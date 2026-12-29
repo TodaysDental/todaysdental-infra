@@ -12,6 +12,9 @@ bucket behind CloudFront.
 The website files are not published from here. A push to `main` in a website's
 repo builds it and publishes it (`.github/workflows/deploy.yml` there).
 
+All three moved here from Amplify on 2026-12-29. The Amplify apps are kept as a
+fallback, with auto-build off, until about 2027-01-12.
+
 ## Where things are
 
 | What | File |
@@ -60,7 +63,7 @@ the captcha only accept the real domain.
 ## Switching a site
 
 One site at a time, at a quiet hour. **The site is down between steps 2 and 4**,
-roughly 5 to 15 minutes: CloudFront does not let two distributions have the same
+1 to 3 minutes for these three: CloudFront does not let two distributions have the same
 domain, and Amplify has its own.
 
 1. Check that the test address is right, that the certificate is issued, and
